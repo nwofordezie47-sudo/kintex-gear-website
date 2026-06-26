@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections | KINETIX</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <style>
+        .collection-hero {
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            position: relative;
+            margin-bottom: 2rem;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .collection-hero h2 {
+            font-size: 5rem;
+            z-index: 2;
+            position: relative;
+        }
+
+        .collection-hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.4);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <div class="logo">KINETIX</div>
+            <div class="nav-links">
+                <a href="index.html">NEW ARRIVALS</a>
+                <a href="shop.html">MEN</a>
+                <a href="shop.html">WOMEN</a>
+                <a href="collections.html" style="border-bottom: 4px solid var(--volt);">COLLECTIONS</a>
+            </div>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-bag"></i> (0)
+            </div>
+        </nav>
+    </div>
+
+    <div class="collection-hero" style="background-image: url('https://placehold.co/1920x800/222/ccff00?text=Night+Run+City');">
+        <h2>NIGHT RUN</h2>
+    </div>
+
+    <div class="container">
+        <p style="text-align: center; max-width: 600px; margin: 0 auto 4rem; font-size: 1.2rem;">
+            Designed for visibility in low-light conditions. Reflective materials meet high-performance wicking fabrics.
+        </p>
+
+        <div class="grid-3">
+             <div class="product-card">
+                <div class="p-image">
+                    <img src="https://placehold.co/600x800/111/fff?text=Reflective+Jacket" alt="Jacket">
+                </div>
+                <div class="p-category">Outerwear</div>
+                <div class="p-details">
+                    <span>Flash Jacket</span>
+                    <span>$180</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="p-image">
+                    <img src="https://placehold.co/600x800/111/fff?text=Neon+Beanie" alt="Beanie">
+                </div>
+                <div class="p-category">Accessories</div>
+                <div class="p-details">
+                    <span>Hi-Vis Knit Cap</span>
+                    <span>$35</span>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="p-image">
+                    <img src="https://placehold.co/600x800/111/fff?text=Luminous+Gloves" alt="Gloves">
+                </div>
+                <div class="p-category">Accessories</div>
+                <div class="p-details">
+                    <span>Touch Running Gloves</span>
+                    <span>$40</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="collection-hero" style="background-image: url('https://placehold.co/1920x800/fff/000?text=Yoga+Studio'); margin-top: 6rem;">
+        <h2 style="color: black; text-shadow: 2px 2px white;">ZENITH YOGA</h2>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="logo" style="margin-bottom: 2rem;">KINETIX</div>
+            <div style="margin-top: 4rem; color: #666; font-size: 0.8rem;">
+                &copy; 2026 Kinetix Gear. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
